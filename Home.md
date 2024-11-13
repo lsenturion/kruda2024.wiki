@@ -1,0 +1,1 @@
+Aqui vamos a dejar todos los reportes de errores realizados.
